@@ -4,13 +4,13 @@ Welcome to the graphql_handson wiki!
 
 まずは Flutter 環境を構築する。
 
-今回のハンズオンでは Dart 2.18 (Flutter 3.3.7) を使う。
+今回のハンズオンでは Dart 2.18 (Flutter 3.3.8) を使う。
 
 ```bash
 flutter --version
 
-Flutter 3.3.7 • channel stable • https://github.com/flutter/flutter.git
-Framework • revision e99c9c7cd9 (5 days ago) • 2022-11-01 16:59:00 -0700
+Flutter 3.3.8 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision 52b3dc25f6 (3 days ago) • 2022-11-09 12:09:26 +0800
 Engine • revision 857bd6b74c
 Tools • Dart 2.18.4 • DevTools 2.15.0
 ```
